@@ -493,7 +493,7 @@ document.addEventListener('DOMContentLoaded', () => {
 // Service Worker for offline support (optional)
 if ('serviceWorker' in navigator) {
     window.addEventListener('load', () => {
-        navigator.serviceWorker.register('/sw.js').catch(() => {
+        navigator.serviceWorker.register('./sw.js').catch(() => {
             // Service worker registration failed, no problem
         });
     });
